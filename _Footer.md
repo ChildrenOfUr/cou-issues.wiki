@@ -1,1 +1,1 @@
-_**Still need help? Email us at [publicrelations@childrenofur.com](mailto:publicrelations@childrenofur.com)!**_
+Still need help? Email us at [publicrelations@childrenofur.com](mailto:publicrelations@childrenofur.com)!

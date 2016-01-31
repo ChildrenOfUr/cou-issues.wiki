@@ -4,7 +4,7 @@ The `/setname` command has been removed, so you'll need to change your username 
 
 #Steps
 
-1. Go to [our website](http://childrenofur.com/) (which, if you're reading this on it, you have already done).
+1. Go to [our website](http://childrenofur.com/)
 
 1. Log in
  2. If you are already logged in, you'll see your username at the top. You're all set, go to step 3.

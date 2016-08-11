@@ -1,7 +1,4 @@
 Welcome to the cou-issues wiki!
 
-Click the Pages menu to the right to get help with several things before reporting a bug. If you can't find what you're looking for, use the links to the right to contact us.
-
-**Common Questions**
-* [How do I customize my avatar?](https://github.com/ChildrenOfUr/cou-issues/wiki/Customizing-your-avatar)
-* [The game won't load!](https://github.com/ChildrenOfUr/cou-issues/wiki/Loading-issues)
+This is used mainly for general CoU internal documentation.
+For troubleshooting the game, try looking at our [official help page](http://childrenofur.com/help/).

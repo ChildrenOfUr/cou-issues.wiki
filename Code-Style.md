@@ -206,7 +206,7 @@ return {};
 
 ### Indentation
 
-* Indent lines with a 2-space-width tab character or 2 spaces.
+* Indent lines with a 2-space-width tab character.
 
 ```html
 <html>

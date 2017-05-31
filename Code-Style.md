@@ -8,7 +8,7 @@
 
 ### Indentation
 
-* Indent lines with a 4-space-width tab character or 4 spaces.
+* Indent lines with a 4-space-width tab character
 * Indent continued statements the same way.
 
 ```dart
